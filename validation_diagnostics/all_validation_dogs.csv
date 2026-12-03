@@ -1,0 +1,7 @@
+model,condition,images,predicted_dog,predicted_cat,wrong_to_dog,dog_to_wrong
+cnn,original,500,406,53,0,0
+cnn,grayscale,500,374,87,13,45
+cnn,horizontal_flip,500,397,60,17,26
+resnet18,original,500,433,54,0,0
+resnet18,grayscale,500,397,77,22,58
+resnet18,horizontal_flip,500,433,53,20,20

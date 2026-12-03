@@ -1,0 +1,3 @@
+schedule,best_epoch,val_acc_pct,val_loss_at_best,total_sec
+constant,30,86.08,0.451223583984375,417.7633997080047
+cosine,27,88.16,0.37424619140625,452.89604233400314

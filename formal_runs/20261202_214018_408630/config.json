@@ -1,0 +1,23 @@
+{
+  "loss": "cross_entropy",
+  "optimizer": "sgd",
+  "lr": 0.05,
+  "weight_decay": 0.0,
+  "momentum": 0.9,
+  "batch_size": 128,
+  "train_seed": 34,
+  "split_seed": 34,
+  "split_file": "splits.json",
+  "tune_epochs": 8,
+  "tune_best_epoch": 8,
+  "tune_val_acc_pct": 80.5,
+  "tune_val_loss": 0.625461279296875,
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "formal_epochs": 30,
+  "formal_device": "mps",
+  "formal_torch_version": "2.15.0",
+  "train_size": 45000,
+  "val_size": 5000,
+  "timing": "Training, validation, checkpoint and epoch log writes"
+}

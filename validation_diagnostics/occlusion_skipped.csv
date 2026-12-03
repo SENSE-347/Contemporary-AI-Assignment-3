@@ -1,0 +1,4 @@
+sample_id,group,reason
+12341,new_dog_to_cat,no_equal_area_patch_in_both_regions
+18552,new_dog_to_cat,no_equal_area_patch_in_both_regions
+40014,both_correct,no_equal_area_patch_in_both_regions

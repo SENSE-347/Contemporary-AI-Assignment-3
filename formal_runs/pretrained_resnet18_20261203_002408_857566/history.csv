@@ -1,0 +1,2 @@
+epoch,phase,head_lr,layer4_lr,train_loss,train_acc_pct,val_loss,val_acc_pct,trainable_params,epoch_sec
+1,head,0.001,0.0,0.6214220920138889,79.41555555555556,0.467967431640625,83.88,5130,138.16374233299575

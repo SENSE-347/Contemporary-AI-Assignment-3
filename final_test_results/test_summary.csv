@@ -1,0 +1,3 @@
+model,correct,total,top1_pct,checkpoint
+cnn,8855,10000,88.55,/Users/sense/Desktop/大三上/当代人工智能/实验3/formal_runs/label_smoothing_20261203_090153_772748/best.pt
+resnet18,9297,10000,92.97,/Users/sense/Desktop/大三上/当代人工智能/实验3/formal_runs/pretrained_resnet18_20261203_002715_202172/best.pt

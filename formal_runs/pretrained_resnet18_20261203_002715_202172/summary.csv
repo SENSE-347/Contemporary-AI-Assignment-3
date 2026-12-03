@@ -1,0 +1,3 @@
+model,weights,input_size,best_phase,best_epoch,val_acc_pct,val_loss_at_best,total_params,trainable_params_at_best,total_sec
+E3 CNN,random initialization,32,cosine,27,88.16,0.37424619140625,288746,288746,452.89604233400314
+E5 ResNet-18,IMAGENET1K_V1,224,layer4+head,8,93.36,0.2188666748046875,11181642,8398858,1856.008935417005

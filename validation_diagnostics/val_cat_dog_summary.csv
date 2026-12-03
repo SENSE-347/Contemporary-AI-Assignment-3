@@ -1,0 +1,5 @@
+model,true_label,predicted_label,count,true_class_total,error_pct
+cnn,dog,cat,53,500,10.6
+cnn,cat,dog,48,500,9.6
+resnet18,dog,cat,54,500,10.8
+resnet18,cat,dog,17,500,3.4
